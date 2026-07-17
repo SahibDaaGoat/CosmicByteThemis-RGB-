@@ -1,0 +1,5 @@
+Capture Summary
+=====================
+Reports : 732
+Length  : 1032
+Report IDs : {6: 732}
